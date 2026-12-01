@@ -53,7 +53,7 @@ TOOLS = [
     fn("update_task", "Update a task's status when the student reports progress.",
        {"task_id": S, "status": {"type": "string", "enum": tools.STATUSES}, "note": S}, ["task_id", "status"]),
     fn("check_deadlines", "List overdue tasks and tasks due within 3 days."),
-    fn("list_guides", "List quick-tip guides (food delivery, parcels, shopping, campus systems, emergency)."),
+    fn("list_guides", "List quick-tip guides (parcels, food, shopping, money, school systems, library, gym/sports, hostel, health, emergency)."),
     fn("read_guide", "Read one guide.", {"guide_id": S}, ["guide_id"]),
     fn("list_offices", "List XMUM offices and their emails."),
     fn("draft_email", "Save an email draft for the student to review and send themselves.",
@@ -91,7 +91,8 @@ class Agent:
     def ask(self, text: str, max_steps: int = 8, on_step=None) -> str:
         """on_step(step, tool_name, args, result) is called after each tool call (the web page uses it)."""
         self.messages[0] = {"role": "system", "content": system_prompt()}  # keep 'today' up to date
-        self.messages.append({"role": "user", "content": text})
+        lang = reply_language(text)
+        self.messages.append({"role": "user", "content": f"{text}\n\n[Reply in {lang}, even if earlier messages used another language.]"})
         for step in range(1, max_steps + 1):
             msg = get_client().chat.completions.create(model=MODEL, messages=self.messages, tools=TOOLS,
                                                  extra_body=EXTRA).choices[0].message
@@ -107,6 +108,17 @@ class Agent:
                 (on_step or _print_step)(step, call.function.name, args, result)
                 self.messages.append({"role": "tool", "tool_call_id": call.id, "content": result})
         return "Sorry, that took too many steps. Please try a simpler question."
+
+
+def reply_language(text: str) -> str:
+    """Decide the reply language from the student's message itself (small models tend to stick to the earlier language)."""
+    cjk = sum('\u4e00' <= c <= '\u9fff' for c in text)
+    letters = sum(c.isascii() and c.isalpha() for c in text)
+    if cjk and cjk >= letters / 4:
+        return "Chinese (Simplified)"
+    if letters and all(ord(c) < 0x250 for c in text if c.isalpha()) and cjk == 0:
+        return "English (or the Latin-script language this message is written in, e.g. Malay or Indonesian)"
+    return "the same language as this message"
 
 
 def _print_step(step, name, args, result):

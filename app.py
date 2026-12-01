@@ -256,7 +256,7 @@ with tab_guide:
     st.caption("Quick tips from official sources, students and community guides · 官方资料、学生经验与社区攻略")
     guides = tools.KB_GUIDES["guides"]
     icons = {"parcels": "📦", "food_delivery": "🍜", "shopping": "🛒", "money_payments": "💳", "campus_systems": "💻",
-             "library": "📖", "hostel_life": "🏠", "health": "🩺", "emergency": "🚨"}
+             "library": "📖", "sports": "🏸", "hostel_life": "🏠", "health": "🩺", "emergency": "🚨"}
     cols = st.columns(2)
     for i, g in enumerate(guides):
         with cols[i % 2].expander(f"{icons.get(g['id'], '📌')}  {g['title']}"):
