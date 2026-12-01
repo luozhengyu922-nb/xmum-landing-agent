@@ -1,0 +1,90 @@
+{
+  "_note": "Light layer: quick tips + public links. 'source_type': official | student (project author's experience) | community (大马口袋, student-run account). Never log into or read university systems - only point to public entry pages.",
+  "guides": [
+    {
+      "id": "parcels",
+      "title": "Receiving parcels",
+      "status": "verified",
+      "source_type": "student + community",
+      "content": "Address: Xiamen University Malaysia, Jalan Sunsuria, Bandar Sunsuria, 43900 Sepang, Selangor. Write the recipient as your FULL English name + student ID. All parcels go to the parcel office at B1-109, open Mon-Fri 14:00-17:00 (closed weekends and public holidays). Take a queue number and bring your PHYSICAL student card or passport - photos are not accepted. Collecting for a friend needs the owner's physical card/passport. You sign with full name and student ID. Parcels arriving today can be collected from the next working day. Queues are long - go early.",
+      "links": []
+    },
+    {
+      "id": "food_delivery",
+      "title": "Food delivery",
+      "status": "verified",
+      "source_type": "student + community",
+      "content": "Shops on Bell Avenue (next to campus) and the campus canteens run their own delivery groups - mostly WeChat groups that classmates add you to. Self-delivering shops usually leave food on the delivery table on the hostel G floor. App orders (Grab, foodpanda, etc.) are usually collected at the East Gate - pick them up soon after the notification.",
+      "links": []
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping (online and offline)",
+      "status": "verified",
+      "source_type": "student + community",
+      "content": "Online: Lazada and Shopee locally; Taobao, JD and Pinduoduo have overseas/international modes. On campus: UHub supermarket (B1, LG floor, about 08:00-02:00, the largest on campus) and 3E at LY3. Bell Avenue has a slightly bigger supermarket. The nearest small mall is KIPMall.",
+      "links": []
+    },
+    {
+      "id": "money_payments",
+      "title": "Cash, ATMs and paying on campus",
+      "status": "verified",
+      "source_type": "student + community",
+      "content": "ATMs: B1 building and the D6 canteen ground floor; the one near UHub accepts UnionPay/Visa/Mastercard. Most campus restaurants accept Alipay, WeChat Pay, Touch 'n Go and the campus card. Laundry machines in hostels take Alipay or Touch 'n Go via QR code (about RM4-5 per wash or dry). School fees cannot be paid with WeChat Pay or Alipay.",
+      "links": []
+    },
+    {
+      "id": "campus_systems",
+      "title": "School systems: courses, materials, attendance, plagiarism check",
+      "status": "verified",
+      "source_type": "student",
+      "content": "Only public entry pages are listed - log in yourself with your school account (studentID@xmu.edu.my). Course registration and grades: ac.xmu.edu.my. Course materials and assignments: l.xmu.edu.my. Attendance: cas.xmu.edu.my. Plagiarism check: log into the Turnitin website with your student account and enter the course key from your lecturer; if the lecturer asks, submit similarity / AI-check results on cas.xmu.edu.my. Accounts for different systems may not share passwords - write them down.",
+      "links": ["https://ac.xmu.edu.my", "https://l.xmu.edu.my", "https://cas.xmu.edu.my", "https://linc.xmu.edu.my"]
+    },
+    {
+      "id": "library",
+      "title": "Library",
+      "status": "verified",
+      "source_type": "student + community",
+      "content": "In A3 (main building), floors 1-3. Enter by taking the library lift from the G floor to floor 2 (the floor 1 entrance is closed for now). Term-time hours: Mon-Fri 09:00-22:00, weekends/holidays 09:00-17:00 (different during breaks). Tap your student card to enter. Book discussion rooms online 3 days ahead at eservices.xmu.edu.my. Borrowed books can be kept up to one month. No drinks inside; it is cold - bring a jacket.",
+      "links": ["https://eservices.xmu.edu.my/"]
+    },
+    {
+      "id": "hostel_life",
+      "title": "Hostel life: repairs, pantry, laundry, rules",
+      "status": "verified",
+      "source_type": "community",
+      "content": "Repairs: report online at app.xmu.edu.my/maintenance and wait for an email with the visit time; the maintenance office (B1-G13, Mon-Fri 14:00-17:00) helps if online doesn't work. Pantry has filtered water, microwave and a shared fridge - fridges are emptied for cleaning on Thursday afternoons and leftover items are thrown away Friday morning. Electric cookers are OK, open flames are not. No curfew, but entering hostels of the opposite gender is not allowed. Keep rooms ventilated and use dehumidifier boxes to avoid mould.",
+      "links": ["https://app.xmu.edu.my/maintenance"]
+    },
+    {
+      "id": "health",
+      "title": "Seeing a doctor on campus",
+      "status": "verified",
+      "source_type": "community",
+      "content": "PluX Health Clinic: B1 G floor, opposite the ATM (a bit hidden). Emergency and pharmacy open 24 hours incl. holidays; doctor consultations 09:00-17:00 daily (lunch 13:00-14:00), no doctor on public holidays. Student medical insurance can be used there. The Chinese Medicine Centre (B1 G floor) offers free consultations by lecturers/practitioners - book early, it fills up. For insurance cards and services ask ISAO.",
+      "links": []
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency contacts",
+      "status": "verified",
+      "source_type": "official",
+      "content": "Police emergency: 999. Campus security patrols 24 hours with guard posts near the hostels. For medical or legal emergencies, ISAO provides assistance (internationaloffice@xmu.edu.my, +603-88006838).",
+      "links": ["https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"]
+    }
+  ],
+  "office_tips": "All offices are closed on weekends and public holidays. Email from your SCHOOL email - offices may not handle emails from private addresses.",
+  "offices": {
+    "International Student Affairs Office (ISAO) - visa, passport, medical insurance card": {"email": "internationaloffice@xmu.edu.my", "where": "B1-104", "hours": "Mon-Fri 09:00-17:00"},
+    "Student Affairs & Accommodation Office - daily issues, room change, keys": {"email": "studentaffairs@xmu.edu.my / studentaccommodation@xmu.edu.my", "where": "B1-107", "hours": "Mon-Fri 08:30-17:30"},
+    "Parcel office": {"email": "studentaffairs@xmu.edu.my", "where": "B1-109", "hours": "Mon-Fri 14:00-17:00"},
+    "Maintenance": {"email": "online form: app.xmu.edu.my/maintenance", "where": "B1-G13", "hours": "Mon-Fri 14:00-17:00"},
+    "IT Office - school accounts, campus card replacement": {"email": "it@xmu.edu.my", "where": "B1-G09", "hours": "Mon-Fri 08:30-17:30"},
+    "Academic Affairs Office - courses, grades, attendance appeals, letters": {"email": "xmumac@xmu.edu.my", "where": "A3-702", "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"},
+    "Finance Office - tuition, hostel, visa fees, deposits": {"email": "finance@xmu.edu.my", "where": "A3-711", "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"},
+    "Chinese Student Work Group (中国学生工作组)": {"email": "zgxs@xmu.edu.my", "where": "B1-101", "hours": "Mon-Fri"},
+    "Library": {"email": "librarian@xmu.edu.my", "where": "A3, floors 1-3", "hours": "see library guide"},
+    "General enquiries": {"email": "info@xmu.edu.my", "where": "", "hours": ""}
+  }
+}

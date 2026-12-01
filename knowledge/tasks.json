@@ -1,0 +1,659 @@
+{
+  "_note": "Core 'landing' tasks for new XMUM international students. Official facts checked on 2026-11-25/27. 'steps' and 'sources' = official information. 'community_tips' = student experience or community guides: present as tips, not rules. Tips starting with 'verify:' must be confirmed with ISAO. Deadline: anchor (arrival | semester_start | pass_expiry), direction (before | after), unit (calendar | working days, public holidays not counted). 'optional': true means the student can skip it.",
+  "categories": {
+    "arrival": "Airport -> campus",
+    "phone": "SIM card",
+    "campus": "Registration, hostel, student ID",
+    "visa": "Student pass, medical screening, renewal",
+    "money": "Fees, bank, e-wallet",
+    "transport": "Daily transport"
+  },
+  "tasks": [
+    {
+      "id": "send_arrival_info",
+      "category": "arrival",
+      "title": "Send your arrival details to XMUM ISAO",
+      "when": "before arrival",
+      "depends_on": [],
+      "deadline": {
+        "anchor": "arrival",
+        "direction": "before",
+        "unit": "calendar",
+        "days": 7
+      },
+      "steps": [
+        "Email your name, passport number, departure point, date, flight number and arrival time to the International Student Affairs Office (ISAO).",
+        "Also send a copy of your flight ticket and your stamped single entry visa (SEV) if you have one.",
+        "The XMUM handbook says to send arrival date and time at least 7 days before you land."
+      ],
+      "documents": [
+        "Flight ticket",
+        "Passport details",
+        "SEV / eVISA (if applicable)"
+      ],
+      "where": "Email ISAO: internationaloffice@xmu.edu.my",
+      "tips": [
+        "Airport pickup is arranged from these details, and is offered 'if available' - confirm with ISAO."
+      ],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [],
+      "phase": "before"
+    },
+    {
+      "id": "mdac",
+      "category": "arrival",
+      "title": "Fill in the Malaysia Digital Arrival Card (MDAC)",
+      "when": "within 3 days before arrival",
+      "depends_on": [],
+      "deadline": {
+        "anchor": "arrival",
+        "direction": "before",
+        "unit": "calendar",
+        "days": 0
+      },
+      "steps": [
+        "Submit the MDAC online on the official Immigration website, no earlier than 3 days before arrival.",
+        "Keep a copy (digital or printed) to show at immigration."
+      ],
+      "documents": [
+        "Passport",
+        "Flight details",
+        "Malaysian address (XMUM)"
+      ],
+      "where": "https://imigresen-online.imi.gov.my/mdac/main (official site only - beware of fake MDAC websites)",
+      "tips": [
+        "MDAC is free. Any site asking for payment is not the official one."
+      ],
+      "sources": [
+        "https://imigresen-online.imi.gov.my/mdac/main",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [],
+      "phase": "before"
+    },
+    {
+      "id": "airport_to_campus",
+      "category": "arrival",
+      "title": "Get from the airport (KLIA / KLIA2) to XMUM",
+      "when": "arrival day",
+      "depends_on": [
+        "send_arrival_info",
+        "mdac"
+      ],
+      "deadline": null,
+      "steps": [
+        "At immigration show: passport, flight ticket/boarding pass, eVAL, SEV or eVISA, offer letter, MDAC. First-time arrivals use the staffed immigration counter.",
+        "New students arriving for intake: XMUM arranges a pickup bus - this is why you send your arrival details to ISAO beforehand. Staff meet you after immigration.",
+        "XMUM says students must NOT arrange friends/relatives to pick them up from the airport.",
+        "Without pickup: take KLIA Transit (NOT the non-stop KLIA Ekspres) to Salak Tinggi station - about 7 min from KLIA T1, 11 min from KLIA T2 - then a short ride (e.g. Grab) to campus. At KLIA T1 the ERL station is on Level 1.",
+        "Fare Salak Tinggi <-> KLIA T1/T2: RM5.80 one-way from 1 Jan 2027 (ERL fare revision). Buying online or in the KLIA Ekspres app gives 10% off.",
+        "Trains towards Salak Tinggi run from about 5:20am; the last train leaves KLIA T2 around 12:30am and KLIA T1 around 12:34am. Late-night arrivals: check the timetable first."
+      ],
+      "documents": [
+        "Passport",
+        "eVAL",
+        "SEV / eVISA",
+        "Offer letter",
+        "MDAC copy",
+        "Boarding pass"
+      ],
+      "where": "KLIA / KLIA2 -> Salak Tinggi ERL station -> XMUM",
+      "tips": [
+        "Immigration gives a Special Pass valid 30 days - the student pass process must finish within this time.",
+        "Bring enough money for the first two months (XMUM advice)."
+      ],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/contact-us",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf",
+        "https://www.kliaekspres.com/media/o3tljbdm/erl-train-services-guideline-english-v1.pdf",
+        "https://bernama.com/en/general/news.php?id=2613664",
+        "https://soyacincau.com/2026/10/01/klia-ekspres-and-transit-adult-fares-to-hit-rm65-starting-1st-january-2027/"
+      ],
+      "community_tips": [
+        {
+          "tip": "First entry: use the staffed immigration counter so you get an entry stamp (ISAO asks for a copy at registration). On later trips the autogate is fine - it did not cause problems for visa renewal.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Later trips (not intake): KLIA Transit to Salak Tinggi, then Grab to campus or right to your hostel, about RM7-10. A taxi/Grab straight from the airport to campus costs RM30+.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Parents are not required to come. New students take the school bus; parents travelling with you need to get to campus by themselves.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "You can pay at the KLIA Transit gate with a contactless bank card or Touch 'n Go card.",
+          "source": "https://railtravelstation.com/express-rail-link/klia-transit/"
+        }
+      ],
+      "phase": "day1"
+    },
+    {
+      "id": "sim_card",
+      "category": "phone",
+      "title": "Get a local prepaid SIM card",
+      "when": "first 1-2 days",
+      "depends_on": [],
+      "deadline": null,
+      "steps": [
+        "Go to an official telco shop or authorised dealer (e.g. at the airport).",
+        "Register in person with your ORIGINAL passport - photocopies and photos are not accepted.",
+        "Foreigners can register at most 2 prepaid SIMs per telco (2026 MCMC rules)."
+      ],
+      "documents": [
+        "Original passport",
+        "Student pass or student ID (if asked for student registration)"
+      ],
+      "where": "Telco shop / authorised dealer",
+      "tips": [
+        "verify: Under 2026 rules a tourist-registered SIM expires after 3 months. Ask the shop whether to register as a student, or re-register after your student pass is endorsed.",
+        "Never buy a SIM that is already activated before registration - this is prohibited."
+      ],
+      "sources": [
+        "https://www.u.com.my/en/personal/support/self-help/prepaid-registration-guideline",
+        "https://www.malaymail.com/news/malaysia/2026/02/26/tourists-beware-prepaid-sim-cards-now-valid-for-only-three-months-in-malaysia/210543"
+      ],
+      "community_tips": [
+        {
+          "tip": "SIM cards are sold at KK Mart, 7-Eleven and other convenience stores; you can also get one at an official telco counter at the airport.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Turn on international roaming on your home number before you leave; switch off roaming data once you have a local SIM. Keep your home number for verification codes of home-country apps.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "phase": "day1"
+    },
+    {
+      "id": "registration_day",
+      "category": "campus",
+      "title": "Registration day: hostel keys, campus card, uniform, school email",
+      "when": "day you arrive for intake",
+      "depends_on": [
+        "airport_to_campus"
+      ],
+      "deadline": null,
+      "steps": [
+        "XMUM staff guide new students through registration on the day.",
+        "You collect your hostel keys, campus (student ID) card and uniform together at registration.",
+        "Your school email account is set up with staff guidance (format: studentID@xmu.edu.my). Most school systems use this account."
+      ],
+      "documents": [
+        "Passport",
+        "Offer letter"
+      ],
+      "where": "As guided by staff on registration day",
+      "tips": [
+        "Offices may not handle emails sent from private email addresses - use your school email to contact them."
+      ],
+      "community_tips": [
+        {
+          "tip": "Registration is guided step by step; you don't need to plan the order yourself.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        }
+      ],
+      "sources": [
+        "Student experience (project author, XMUM international student, 2026)",
+        "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+      ],
+      "phase": "day1"
+    },
+    {
+      "id": "report_isao",
+      "category": "campus",
+      "title": "Report to the International Student Affairs Office (ISAO)",
+      "when": "within 1 working day after arrival",
+      "depends_on": [
+        "airport_to_campus"
+      ],
+      "deadline": {
+        "anchor": "arrival",
+        "direction": "after",
+        "unit": "working",
+        "days": 1
+      },
+      "steps": [
+        "Go to ISAO (B1-104), 9am-5pm.",
+        "Bring your original passport, a photocopy of the passport (incl. the entry stamp) and your XMUM offer letter.",
+        "ISAO registers you as an international student and guides you on the medical screening."
+      ],
+      "documents": [
+        "Original passport",
+        "Passport photocopy + entry stamp copy",
+        "Offer letter"
+      ],
+      "where": "ISAO, B1-104 | internationaloffice@xmu.edu.my | +603-88006838",
+      "tips": [],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [
+        {
+          "tip": "verify: students are not sure whether the passport is collected on registration day or a few days later - follow ISAO's instructions on the day.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        }
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "hostel_checkin",
+      "category": "campus",
+      "title": "Move into your on-campus hostel",
+      "when": "arrival day / first days",
+      "depends_on": [
+        "registration_day"
+      ],
+      "deadline": null,
+      "steps": [
+        "Confirm your on-campus accommodation before arrival.",
+        "Keys are handed out on registration day.",
+        "Pay the hostel fee per semester; a RM500 hostel deposit is refunded after check-out inspection (no damage, no unpaid fees)."
+      ],
+      "documents": [
+        "Passport",
+        "Offer letter"
+      ],
+      "where": "Student Affairs / Accommodation Office, B1-107 | studentaccommodation@xmu.edu.my | Mon-Fri 08:30-17:30",
+      "tips": [
+        "verify: the XMUM web page says students must stay on campus for at least 1 year; the March 2025 handbook words this differently for students from China. Students report that Chinese students must live on campus in principle; other international students follow the official page."
+      ],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [
+        {
+          "tip": "Chinese new students get twin rooms with a Chinese roommate, assigned randomly (often by region/major or arrival time). Most are placed in the LY area, some in the D area.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Want to live with a friend? Apply to change rooms at B1-107 after rooms are assigned. Emailing to request a roommate rarely works.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Lost key: apply for a replacement at B1-107 with your campus card and passport.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Rooms have bed frame + mattress, desk, chair, wardrobe, air-con, water heater and private bathroom; bring your own bedding. Water and internet are free; electricity is split with your roommate and paid online.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "Small appliances (hair dryer, small cooker) are OK; fridges and washing machines found in rooms are confiscated.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "Semester fees cover holidays, so you can stay on campus during breaks at no extra cost.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "phase": "day1"
+    },
+    {
+      "id": "student_id",
+      "category": "campus",
+      "title": "Campus card (student ID)",
+      "when": "after paying fees",
+      "depends_on": [
+        "registration_day"
+      ],
+      "deadline": null,
+      "steps": [
+        "XMUM issues the student ID card upon payment of fees; new students collect it at registration.",
+        "It gives access to campus facilities (library gates, parcels, etc.)."
+      ],
+      "documents": [],
+      "where": "As instructed by XMUM",
+      "tips": [],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines"
+      ],
+      "community_tips": [
+        {
+          "tip": "Lost card: fill in the replacement form, pay at the Finance Office (A3-711), then bring the receipt to IT at B1-G09 to collect the new card.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "phase": "day1"
+    },
+    {
+      "id": "medical_screening",
+      "category": "visa",
+      "title": "Post-arrival medical screening (EMGS panel clinic)",
+      "when": "within 7 working days after arrival",
+      "depends_on": [
+        "report_isao"
+      ],
+      "deadline": {
+        "anchor": "arrival",
+        "direction": "after",
+        "unit": "working",
+        "days": 7
+      },
+      "steps": [
+        "ISAO guides you to book an appointment at an EMGS-approved clinic.",
+        "Attend the screening; you need the medical clearance for the student pass.",
+        "If not cleared, further tests may be needed, or you can appeal to EMGS through the university."
+      ],
+      "documents": [
+        "Passport",
+        "Documents ISAO tells you to bring"
+      ],
+      "where": "EMGS panel clinic (booked with ISAO's help)",
+      "tips": [
+        "MANDATORY. Missing the 7-working-day window can lead to the student pass application being rejected/cancelled."
+      ],
+      "sources": [
+        "https://visa.educationmalaysia.gov.my/guidelines/medical-screening",
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [
+        {
+          "tip": "The school organises the screening: first a check on campus (Chinese Medicine Centre, B1 G floor), then a school bus takes you to the designated clinic for the second part.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "Tests: height and weight, blood test, urine test, X-ray and blood pressure. If your blood pressure is high, you may rest and be measured again.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "Waiting time varies a lot by batch (some finish by noon, others in the evening) - keep that day free.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "student_pass",
+      "category": "visa",
+      "title": "Submit passport for Student Pass endorsement",
+      "when": "after medical clearance, within 7 working days of arrival",
+      "depends_on": [
+        "medical_screening"
+      ],
+      "deadline": {
+        "anchor": "arrival",
+        "direction": "after",
+        "unit": "working",
+        "days": 7
+      },
+      "steps": [
+        "After medical clearance, submit your passport to ISAO; ISAO sends it to the Immigration Department.",
+        "Processing: about 3-4 weeks (XMUM web page) or 4-6 weeks (March 2025 handbook).",
+        "Collect your passport with the student pass from ISAO when notified."
+      ],
+      "documents": [
+        "Original passport",
+        "Medical clearance"
+      ],
+      "where": "ISAO, B1-104",
+      "tips": [
+        "After endorsement, carry your valid student pass at all times. Students may not work in Malaysia.",
+        "After the student pass is in your passport, you can use the autogate when leaving and re-entering Malaysia (EMGS notice, July 2024)."
+      ],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf",
+        "https://upnm.edu.my/images/PJAA/muat-turun/EMGS/buletin-2024/julai-2024/autogate-04-Jul-2024.pdf"
+      ],
+      "community_tips": [
+        {
+          "tip": "The visa is either stapled into or stuck in your passport - it varies.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "After you get the student pass, using the autogate for later trips did not affect renewal.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        }
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "ikad",
+      "category": "visa",
+      "title": "Collect your i-Kad",
+      "when": "after student pass endorsement",
+      "depends_on": [
+        "student_pass"
+      ],
+      "deadline": null,
+      "steps": [
+        "The i-Kad is an Immigration ID card you can use instead of your passport within Malaysia.",
+        "EMGS says it is issued within 5 working days of student pass endorsement. You will be notified when to collect it."
+      ],
+      "documents": [],
+      "where": "Collect as notified (via ISAO)",
+      "tips": [],
+      "sources": [
+        "https://visa.educationmalaysia.gov.my/media/docs/arrival_guide_to_mysia.pdf",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [],
+      "phase": "month1"
+    },
+    {
+      "id": "orientation",
+      "category": "campus",
+      "title": "Attend the international student 'Meet and Greet' orientation",
+      "when": "first weeks",
+      "depends_on": [
+        "registration_day"
+      ],
+      "deadline": null,
+      "steps": [
+        "Attend ISAO's Meet and Greet. Topics: immigration rules, visa processes, safety, medical insurance."
+      ],
+      "documents": [],
+      "where": "Announced by ISAO",
+      "tips": [
+        "Valid medical insurance is mandatory throughout your studies."
+      ],
+      "sources": [
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [],
+      "phase": "week1"
+    },
+    {
+      "id": "pay_fees",
+      "category": "money",
+      "title": "Pay tuition and hostel fees",
+      "when": "within 7 working days after the semester starts",
+      "depends_on": [],
+      "deadline": {
+        "anchor": "semester_start",
+        "direction": "after",
+        "unit": "working",
+        "days": 7
+      },
+      "steps": [
+        "Pay online at https://epayment.xmu.edu.my/ or at the Finance Office (A3-711).",
+        "Accepted: UnionPay/Visa/Mastercard debit or credit cards, local or Chinese bank cards, cash in RM, online bank transfer. WeChat Pay and Alipay are not accepted.",
+        "Late payment may lead to an administrative fee of RM30 per week."
+      ],
+      "documents": [],
+      "where": "Finance Office, A3-711 | finance@xmu.edu.my | Mon-Fri 08:30-17:30 (lunch 12:30-13:30)",
+      "tips": [
+        "Hostel electricity is paid separately online (Ecard / ePayment)."
+      ],
+      "community_tips": [],
+      "sources": [
+        "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)",
+        "Student experience (project author, XMUM international student, 2026)"
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "ewallet",
+      "category": "money",
+      "title": "Set up Touch 'n Go eWallet",
+      "when": "after you have a local number",
+      "depends_on": [
+        "sim_card"
+      ],
+      "deadline": null,
+      "steps": [
+        "Install the Touch 'n Go eWallet app and register.",
+        "Complete Account Verification (eKYC): photo of your passport + a selfie."
+      ],
+      "documents": [
+        "Passport",
+        "Phone number"
+      ],
+      "where": "TNG eWallet app",
+      "tips": [
+        "verify: whether a bank account is needed to top up, or other top-up options."
+      ],
+      "sources": [
+        "https://tngdigital.com.my/ekyc.html"
+      ],
+      "community_tips": [
+        {
+          "tip": "Most campus restaurants accept Alipay, WeChat Pay, Touch 'n Go and the campus card. ATMs: B1 (UHub area) and D6 canteen ground floor; UHub's ATM accepts UnionPay/Visa/Mastercard.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        }
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "bank_account",
+      "category": "money",
+      "title": "Open a local bank account (optional)",
+      "when": "after student pass endorsement",
+      "depends_on": [
+        "student_pass"
+      ],
+      "deadline": null,
+      "steps": [
+        "XMUM says ISAO can help you open a bank account and exchange currency, but only AFTER your student pass is endorsed.",
+        "Ask ISAO which banks and documents to use."
+      ],
+      "documents": [
+        "Passport with student pass",
+        "verify: other documents the bank asks for"
+      ],
+      "where": "Ask ISAO",
+      "tips": [
+        "Until then, rely on the money you brought (XMUM advises enough for two months)."
+      ],
+      "sources": [
+        "https://xmu.edu.my/admissions/international-students-guidelines",
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ],
+      "community_tips": [
+        {
+          "tip": "A local bank account is optional. WeChat Pay, Alipay, a UnionPay card plus a Visa/Mastercard cover most needs; Touch 'n Go is more useful day to day.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        },
+        {
+          "tip": "If you want one: XMUM Finance emails the requirements. Apply at school with your passport, then open the account at the bank branch.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "A Visa/Mastercard does not require the Malaysian student pass - a supplementary card under a parent's name works.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "optional": true,
+      "phase": "month1"
+    },
+    {
+      "id": "daily_transport",
+      "category": "transport",
+      "title": "Learn daily transport around campus",
+      "when": "first week",
+      "depends_on": [
+        "sim_card"
+      ],
+      "deadline": null,
+      "steps": [
+        "Nearest rail station: Salak Tinggi (KLIA Transit).",
+        "From Salak Tinggi: about 29 min by KLIA Transit to KL Sentral (XMUM contact page).",
+        "e-hailing (e.g. Grab) needs a working phone number."
+      ],
+      "documents": [],
+      "where": "Salak Tinggi ERL station",
+      "tips": [],
+      "sources": [
+        "https://www.xmu.edu.my/contact-us"
+      ],
+      "community_tips": [
+        {
+          "tip": "Salak Tinggi station is a 10+ minute walk from campus.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Ride apps: Grab (most common, can link Alipay, a bit pricier), inDrive, Bolt (cash or Touch 'n Go only, a bit cheaper).",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "The East Gate is the main pickup point for rides and app food deliveries (closer to the D area).",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "phase": "week1"
+    },
+    {
+      "id": "visa_renewal",
+      "category": "visa",
+      "title": "Renew your student pass (every year)",
+      "when": "3 months before your student pass expires",
+      "depends_on": [
+        "student_pass"
+      ],
+      "deadline": {
+        "anchor": "pass_expiry",
+        "direction": "before",
+        "unit": "calendar",
+        "days": 90
+      },
+      "steps": [
+        "The student pass is valid for one year and must be renewed every year.",
+        "About 3 months before it expires, ISAO emails you; send ISAO the documents they request from your school email.",
+        "Usually: screenshot of this year's visa fee payment, scans of your passport photo page, student pass page and latest Malaysian entry stamp.",
+        "Wait for the email telling you to hand in your original passport at ISAO (B1-104), then wait for the email to collect it."
+      ],
+      "documents": [
+        "Visa fee payment screenshot",
+        "Passport photo page scan",
+        "Student pass page scan",
+        "Latest entry stamp scan"
+      ],
+      "where": "ISAO, B1-104 | internationaloffice@xmu.edu.my | Mon-Fri 09:00-17:00",
+      "tips": [
+        "verify: file format differs between guides (one PDF vs three separate PDFs under 2MB) - follow ISAO's email."
+      ],
+      "community_tips": [
+        {
+          "tip": "Renewal takes longer than the first application - about 2-3 months. The fee students reported for the year was RM2500.",
+          "source": "Student experience (project author, XMUM international student, 2026)"
+        },
+        {
+          "tip": "Students who change programme may have a different timeline - check ISAO's notice.",
+          "source": "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+        }
+      ],
+      "sources": [
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf",
+        "Student experience (project author, XMUM international student, 2026)",
+        "大马口袋 - student-run WeChat/Xiaohongshu account (community guide)"
+      ],
+      "phase": "later"
+    }
+  ],
+  "phases": {
+    "before": "Before you fly · 出发前",
+    "day1": "Arrival day · 到校当天",
+    "week1": "First 2 weeks · 头两周",
+    "month1": "First month · 第一个月",
+    "later": "Every year · 每年"
+  }
+}
