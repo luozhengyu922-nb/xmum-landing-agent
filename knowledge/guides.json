@@ -39,7 +39,12 @@
       "status": "verified",
       "source_type": "student",
       "content": "Only public entry pages are listed - log in yourself with your school account (studentID@xmu.edu.my). Course registration and grades: ac.xmu.edu.my. Course materials and assignments: l.xmu.edu.my. Attendance: cas.xmu.edu.my. Plagiarism check: log into the Turnitin website with your student account and enter the course key from your lecturer; if the lecturer asks, submit similarity / AI-check results on cas.xmu.edu.my. Accounts for different systems may not share passwords - write them down.",
-      "links": ["https://ac.xmu.edu.my", "https://l.xmu.edu.my", "https://cas.xmu.edu.my", "https://linc.xmu.edu.my"]
+      "links": [
+        "https://ac.xmu.edu.my",
+        "https://l.xmu.edu.my",
+        "https://cas.xmu.edu.my",
+        "https://linc.xmu.edu.my"
+      ]
     },
     {
       "id": "library",
@@ -47,7 +52,9 @@
       "status": "verified",
       "source_type": "student + community",
       "content": "In A3 (main building), floors 1-3. Enter by taking the library lift from the G floor to floor 2 (the floor 1 entrance is closed for now). Term-time hours: Mon-Fri 09:00-22:00, weekends/holidays 09:00-17:00 (different during breaks). Tap your student card to enter. Book discussion rooms online 3 days ahead at eservices.xmu.edu.my. Borrowed books can be kept up to one month. No drinks inside; it is cold - bring a jacket.",
-      "links": ["https://eservices.xmu.edu.my/"]
+      "links": [
+        "https://eservices.xmu.edu.my/"
+      ]
     },
     {
       "id": "hostel_life",
@@ -55,7 +62,17 @@
       "status": "verified",
       "source_type": "community",
       "content": "Repairs: report online at app.xmu.edu.my/maintenance and wait for an email with the visit time; the maintenance office (B1-G13, Mon-Fri 14:00-17:00) helps if online doesn't work. Pantry has filtered water, microwave and a shared fridge - fridges are emptied for cleaning on Thursday afternoons and leftover items are thrown away Friday morning. Electric cookers are OK, open flames are not. No curfew, but entering hostels of the opposite gender is not allowed. Keep rooms ventilated and use dehumidifier boxes to avoid mould.",
-      "links": ["https://app.xmu.edu.my/maintenance"]
+      "links": [
+        "https://app.xmu.edu.my/maintenance"
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Gym, swimming pool and sports courts",
+      "status": "verified",
+      "source_type": "community",
+      "content": "All free for students. Gym: B1 building, level 3, open daily 08:00-22:00 incl. weekends and holidays; busiest in the evening; some machines are old - use them carefully. Swimming pool: B1 level 3 (entrance via level 2), Tue-Sun 16:00-22:00, closed Monday for cleaning; changing rooms, showers and lockers; depth about 1.3-2 m; a swimming cap is required. Badminton: 4 courts in B1 between levels 2 and 3, 07:00-23:00; court 3 is reserved for staff on Wednesdays; bring your own racket and shuttlecocks. Table tennis: B1 LG floor (far end), 19:00-23:00, bring your own bat and balls. Yoga room: B1 G floor next to the Chinese Medicine Centre (used by clubs). Outdoor (next to B1): volleyball, tennis, mini football, basketball, running track and football field - open all day, lights until 23:00; school teams and clubs have priority. There is also a newer basketball court between the LY8 and LY9 hostels.",
+      "links": []
     },
     {
       "id": "health",
@@ -71,20 +88,62 @@
       "status": "verified",
       "source_type": "official",
       "content": "Police emergency: 999. Campus security patrols 24 hours with guard posts near the hostels. For medical or legal emergencies, ISAO provides assistance (internationaloffice@xmu.edu.my, +603-88006838).",
-      "links": ["https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"]
+      "links": [
+        "https://www.xmu.edu.my/sites/default/files/2025-07/International-Student-Handbook%28March-2025%29.pdf"
+      ]
     }
   ],
   "office_tips": "All offices are closed on weekends and public holidays. Email from your SCHOOL email - offices may not handle emails from private addresses.",
   "offices": {
-    "International Student Affairs Office (ISAO) - visa, passport, medical insurance card": {"email": "internationaloffice@xmu.edu.my", "where": "B1-104", "hours": "Mon-Fri 09:00-17:00"},
-    "Student Affairs & Accommodation Office - daily issues, room change, keys": {"email": "studentaffairs@xmu.edu.my / studentaccommodation@xmu.edu.my", "where": "B1-107", "hours": "Mon-Fri 08:30-17:30"},
-    "Parcel office": {"email": "studentaffairs@xmu.edu.my", "where": "B1-109", "hours": "Mon-Fri 14:00-17:00"},
-    "Maintenance": {"email": "online form: app.xmu.edu.my/maintenance", "where": "B1-G13", "hours": "Mon-Fri 14:00-17:00"},
-    "IT Office - school accounts, campus card replacement": {"email": "it@xmu.edu.my", "where": "B1-G09", "hours": "Mon-Fri 08:30-17:30"},
-    "Academic Affairs Office - courses, grades, attendance appeals, letters": {"email": "xmumac@xmu.edu.my", "where": "A3-702", "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"},
-    "Finance Office - tuition, hostel, visa fees, deposits": {"email": "finance@xmu.edu.my", "where": "A3-711", "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"},
-    "Chinese Student Work Group (中国学生工作组)": {"email": "zgxs@xmu.edu.my", "where": "B1-101", "hours": "Mon-Fri"},
-    "Library": {"email": "librarian@xmu.edu.my", "where": "A3, floors 1-3", "hours": "see library guide"},
-    "General enquiries": {"email": "info@xmu.edu.my", "where": "", "hours": ""}
+    "International Student Affairs Office (ISAO) - visa, passport, medical insurance card": {
+      "email": "internationaloffice@xmu.edu.my",
+      "where": "B1-104",
+      "hours": "Mon-Fri 09:00-17:00"
+    },
+    "Student Affairs & Accommodation Office - daily issues, room change, keys": {
+      "email": "studentaffairs@xmu.edu.my / studentaccommodation@xmu.edu.my",
+      "where": "B1-107",
+      "hours": "Mon-Fri 08:30-17:30"
+    },
+    "Parcel office": {
+      "email": "studentaffairs@xmu.edu.my",
+      "where": "B1-109",
+      "hours": "Mon-Fri 14:00-17:00"
+    },
+    "Maintenance": {
+      "email": "online form: app.xmu.edu.my/maintenance",
+      "where": "B1-G13",
+      "hours": "Mon-Fri 14:00-17:00"
+    },
+    "IT Office - school accounts, campus card replacement": {
+      "email": "it@xmu.edu.my",
+      "where": "B1-G09",
+      "hours": "Mon-Fri 08:30-17:30"
+    },
+    "Academic Affairs Office - courses, grades, attendance appeals, letters": {
+      "email": "xmumac@xmu.edu.my",
+      "where": "A3-702",
+      "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"
+    },
+    "Finance Office - tuition, hostel, visa fees, deposits": {
+      "email": "finance@xmu.edu.my",
+      "where": "A3-711",
+      "hours": "Mon-Fri 08:30-17:30 (lunch 12:30-13:30)"
+    },
+    "Chinese Student Work Group (中国学生工作组)": {
+      "email": "zgxs@xmu.edu.my",
+      "where": "B1-101",
+      "hours": "Mon-Fri"
+    },
+    "Library": {
+      "email": "librarian@xmu.edu.my",
+      "where": "A3, floors 1-3",
+      "hours": "see library guide"
+    },
+    "General enquiries": {
+      "email": "info@xmu.edu.my",
+      "where": "",
+      "hours": ""
+    }
   }
 }
