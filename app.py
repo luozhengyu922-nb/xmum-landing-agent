@@ -79,12 +79,27 @@ html, body {background: #0A1730;}
 .stat {background: rgba(19,40,74,.66); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 12px; text-align: center;}
 .stat b {font-size: 1.6rem; color: #F4B266; display: block;}
 .stat span {font-size: .8rem; color: #A9B6CC;}
+/* phones held upright: show the WHOLE scene at the top, fill the rest with a blurred copy */
+.bg-blur {display: none;}
+@media (orientation: portrait) and (max-width: 820px) {
+  .bg-blur {display: block; position: fixed; inset: -40px; z-index: -2; pointer-events: none;
+            background: url("app/static/hero_poster.jpg") center/cover; filter: blur(26px) brightness(.7);}
+  .bg-video {object-fit: contain; object-position: center top; height: auto; aspect-ratio: 16/9;}
+  .bg-veil {background: linear-gradient(180deg, rgba(8,18,38,0) 0%, rgba(8,18,38,0) 56.25vw,
+                                         rgba(8,18,38,.35) calc(56.25vw + 1px), rgba(8,18,38,.6) 100%);}
+  .block-container {padding-top: 0 !important;}
+  .hero {padding: calc(56.25vw + 14px) 4px 6px 4px; margin-bottom: 6px;}
+  .hero h1 {font-size: 1.55rem;}
+  .hero p {font-size: .92rem;}
+  .chip {font-size: .75rem; padding: 3px 9px;}
+}
 </style>
 """, unsafe_allow_html=True)
 
 if BG_VIDEO:
     st.markdown('<video class="bg-video" autoplay muted loop playsinline poster="app/static/hero_poster.jpg">'
-                '<source src="app/static/hero.mp4" type="video/mp4"></video><div class="bg-veil"></div>',
+                '<source src="app/static/hero_mobile.mp4" type="video/mp4" media="(max-width: 820px)">'
+                '<source src="app/static/hero.mp4" type="video/mp4"></video><div class="bg-blur"></div><div class="bg-veil"></div>',
                 unsafe_allow_html=True)
 
 # ---------- one private state per browser session ----------
